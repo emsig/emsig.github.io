@@ -9,7 +9,9 @@ BUILDDIR      = _build
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
 
+# One shell per recipe, stopping at the first failing line.
 .ONESHELL:
+.SHELLFLAGS := -ec
 deploy:
 	mkdir deploy
 	cp -r _build/html/* deploy/.
@@ -17,12 +19,15 @@ deploy:
 	cp CNAME deploy/.
 	cp -r .git deploy/.
 	cd deploy/
-	git branch -D gh-pages >/dev/null 2>&1
+	git branch -D gh-pages >/dev/null 2>&1 || true
 	git checkout --orphan gh-pages
 	git add --all
 	git commit -m 'Update website'
-	git push -f --set-upstream origin gh-pages
+	# Push from the original repo: actions/checkout>=6 binds the
+	# credentials to it, not to this copy.
+	git push -f .. gh-pages
 	cd ..
+	git push -f origin gh-pages
 	rm -rf deploy/
 
 preview:
