@@ -32,8 +32,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/empymod-logo.svg
 
-        3D EM modeller for 1D VTI media
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            3D EM modeller for 1D VTI media
 
         .. button-link:: https://empymod.emsig.xyz
             :expand:
@@ -51,21 +52,22 @@ were part of publications.
         Fourier-transform methods are included to transform the responses into
         the space-frequency and space-time domains.
 
-        ++++++
+        .. card-footer::
 
-        .. code:: bash
+            .. code:: bash
 
-            pip install empymod
+                pip install empymod
 
-        .. code:: bash
+            .. code:: bash
 
-            conda install -c conda-forge empymod
+                conda install -c conda-forge empymod
 
     .. grid-item-card::
         :img-top: _static/emg3d-logo.svg
 
-        Multigrid solver for 3D EM diffusion
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Multigrid solver for 3D EM diffusion
 
         .. button-link:: https://emg3d.emsig.xyz
             :expand:
@@ -79,21 +81,22 @@ were part of publications.
         main solver or as preconditioner for Krylov subspace methods, and the
         governing equations are discretized on a staggered Yee grid.
 
-        ++++++
+        .. card-footer::
 
-        .. code:: bash
+            .. code:: bash
 
-            pip install emg3d
+                pip install emg3d
 
-        .. code:: bash
+            .. code:: bash
 
-            conda install -c conda-forge emg3d
+                conda install -c conda-forge emg3d
 
     .. grid-item-card::
         :img-top: _static/elfe3D-logo.svg
 
-        Modelling with the total electric field approach using finite elements in 3D
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Modelling with the total electric field approach using finite elements in 3D
 
         .. button-link:: https://github.com/emsig/elfe3D
             :expand:
@@ -111,8 +114,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/elfe3D_GPR-logo.svg
 
-        Frequency-domain FEM Ground-Penetrating Radar Simulation Code in 3D
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Frequency-domain FEM Ground-Penetrating Radar Simulation Code in 3D
 
         .. button-link:: https://github.com/emsig/elfe3D_GPR
             :expand:
@@ -128,8 +132,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/EMmod-logo.svg
 
-        The electromagnetic response in a layered vertical transverse isotropic medium
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            The electromagnetic response in a layered vertical transverse isotropic medium
 
         .. button-link:: https://github.com/emsig/EMmod
             :expand:
@@ -151,8 +156,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/iEMmod-logo.svg
 
-        Invert frequency-domain electromagnetic data
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Invert frequency-domain electromagnetic data
 
         .. button-link:: https://github.com/emsig/iEMmod
             :expand:
@@ -169,8 +175,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/3Dhom-logo.svg
 
-        Seismoelectromagnetic homogeneous space Green's functions
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Seismoelectromagnetic homogeneous space Green's functions
 
         .. button-link:: https://github.com/emsig/3Dhom
             :expand:
@@ -194,8 +201,9 @@ were part of publications.
     .. grid-item-card::
         :img-top: _static/libdlf-logo.svg
 
-        Library of Digital Linear Filters
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            Library of Digital Linear Filters
 
         .. button-link:: https://github.com/emsig/libdlf
             :expand:
@@ -212,21 +220,22 @@ were part of publications.
         spark the design of new, hopefully more robust filters or filters for
         new applications.
 
-        ++++++
+        .. card-footer::
 
-        .. code:: bash
+            .. code:: bash
 
-            pip install libdlf
+                pip install libdlf
 
-        .. code:: bash
+            .. code:: bash
 
-            conda install -c conda-forge libdlf
+                conda install -c conda-forge libdlf
 
     .. grid-item-card::
         :img-top: _static/pyfftlog-logo.svg
 
-        A python version of FFTLog
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            A python version of FFTLog
 
         .. button-link:: https://pyfftlog.readthedocs.io
             :expand:
@@ -240,21 +249,22 @@ were part of publications.
         Hankel (= Fourier-Bessel) transform of a periodic sequence of
         logarithmically spaced points.
 
-        ++++++
+        .. card-footer::
 
-        .. code:: bash
+            .. code:: bash
 
-            pip install pyfftlog
+                pip install pyfftlog
 
-        .. code:: bash
+            .. code:: bash
 
-            conda install -c conda-forge pyfftlog
+                conda install -c conda-forge pyfftlog
 
     .. grid-item-card::
         :img-top: _static/fftlog-logo.svg
 
-        A python wrapper for FFTLog
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        .. card-header::
+
+            A python wrapper for FFTLog
 
         .. button-link:: https://github.com/emsig/fftlog
             :expand:
@@ -268,15 +278,15 @@ were part of publications.
         Fourier or Hankel (= Fourier-Bessel) transform of a periodic sequence
         of logarithmically spaced points.
 
-        ++++++
+        .. card-footer::
 
-        .. code:: bash
+            .. code:: bash
 
-            pip install fftlog
+                pip install fftlog
 
-        .. code:: bash
+            .. code:: bash
 
-            conda install -c conda-forge fftlog
+                conda install -c conda-forge fftlog
 
 |
 |
@@ -323,11 +333,11 @@ your library):
 
    <p style="line-height:10em">
 
-   <a href=https://pygimli.org><img src="https://www.pygimli.org/_static/gimli_logo.svg" style="max-height: 2cm;"></a>
+   <a href=https://www.pygimli.org><img src="https://www.pygimli.org/_static/gimli_logo.svg" style="max-height: 2cm;"></a>
 
-   <a href=https://simpeg.xyz><img src="https://raw.github.com/simpeg/simpeg/master/docs/images/simpeg-logo.png" style="max-height: 2.5cm;"></a>
+   <a href=https://simpeg.xyz><img src="https://raw.githubusercontent.com/simpeg/simpeg/master/docs/images/simpeg-logo.png" style="max-height: 2.5cm;"></a>
 
-   <a style="margin:1em" href=https://petgem.bsc.es><img src="https://github.com/ocastilloreyes/petgem/raw/master/doc/source/_static/figures/petgem_logo.png" style="max-height: 3cm;"></a>
+   <a style="margin:1em" href=https://ocastilloreyes.github.io/petgem><img src="https://raw.githubusercontent.com/ocastilloreyes/petgem/master/docs/source/_static/brand/01_AF_PETGEM_Logo_No_Claim_Gradient.svg" style="max-height: 3cm;"></a>
 
    <a href=https://custem.readthedocs.io><img src="https://custem.readthedocs.io/en/latest/_static/custEMlogo.png" style="max-height: 1.5cm;"></a>
 
@@ -335,9 +345,9 @@ your library):
 
    <a style="margin:1em" href=https://www.fatiando.org><img src="https://raw.githubusercontent.com/fatiando/logo/main/logos/fatiando-logo-background.png" style="max-height: 3cm;"></a>
 
-   <a href=https://www.gempy.org><img src="https://raw.github.com/cgre-aachen/gempy/master/docs/source/_static/logos/gempy.png" style="max-height: 2.5cm;"></a>
+   <a href=https://www.gempy.org><img src="https://raw.githubusercontent.com/cgre-aachen/gempy/master/docs/source/_static/logos/gempy.png" style="max-height: 2.5cm;"></a>
 
-   <a style="margin:1em" href=https://github.com/softwareunderground/subsurface><img src="https://raw.github.com/softwareunderground/subsurface/main/docs/source/_static/logos/subsurface.png" style="max-height: 3cm;"></a>
+   <a style="margin:1em" href=https://github.com/softwareunderground/subsurface><img src="https://raw.githubusercontent.com/softwareunderground/subsurface/main/docs/source/_static/logos/subsurface.png" style="max-height: 3cm;"></a>
 
    <a href=https://hkex.gitlab.io/resipy><img src="https://hkex.gitlab.io/resipy/_static/logo.png" style="max-height: 3cm;"></a>
 

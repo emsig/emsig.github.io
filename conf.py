@@ -5,6 +5,9 @@ extensions = [
     'sphinx.ext.githubpages',
 ]
 
+# sphinx-design: only the card-header/card-footer directives, no ^^^/+++.
+sd_card_legacy_separators = False
+
 templates_path = ['_templates']
 source_suffix = '.rst'
 
@@ -45,3 +48,33 @@ html_css_files = [
     "style.css",
     "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
 ]
+
+
+# Linkcheck: also check the URLs (href, src) inside raw HTML, such as the
+# logos of the related ecosystem. Only for the linkcheck builder.
+import re  # noqa: E402
+
+from docutils import nodes  # noqa: E402
+from sphinx.transforms.post_transforms import SphinxPostTransform  # noqa: E402
+
+
+class RawHtmlLinks(SphinxPostTransform):
+    builders = ('linkcheck',)
+    default_priority = 790  # Before linkcheck's HyperlinkCollector (800).
+
+    def run(self, **kwargs):
+        for raw in list(self.document.findall(nodes.raw)):
+            if 'html' not in raw.get('format', '').split():
+                continue
+            urls = re.findall(
+                r'''(?:href|src)\s*=\s*["']?(https?://[^"'\s>]+)''',
+                raw.astext(),
+            )
+            for url in urls:
+                ref = nodes.reference('', '', refuri=url)
+                ref.source, ref.line = raw.source, raw.line
+                raw.parent.insert(raw.parent.index(raw) + 1, ref)
+
+
+def setup(app):
+    app.add_post_transform(RawHtmlLinks)

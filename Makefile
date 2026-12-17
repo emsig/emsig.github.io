@@ -17,7 +17,7 @@ deploy:
 	cp CNAME deploy/.
 	cp -r .git deploy/.
 	cd deploy/
-	git branch -D gh-pages &>/dev/null
+	git branch -D gh-pages >/dev/null 2>&1
 	git checkout --orphan gh-pages
 	git add --all
 	git commit -m 'Update website'
@@ -26,7 +26,7 @@ deploy:
 	rm -rf deploy/
 
 preview:
-	xdg-open _build/html/index.html
+	python -c "import pathlib, webbrowser; webbrowser.open(pathlib.Path('_build/html/index.html').resolve().as_uri())"
 
 .PHONY: help Makefile
 
