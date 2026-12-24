@@ -92,6 +92,36 @@ were part of publications.
                 conda install -c conda-forge emg3d
 
     .. grid-item-card::
+        :img-top: _static/empygrad-logo.svg
+
+        .. card-header::
+
+            Analytical gradients for empymod
+
+        .. button-link:: https://github.com/emsig/empygrad
+            :expand:
+            :color: info
+            :click-parent:
+
+            github.com/emsig/empygrad
+
+        **empygrad** adds analytical gradients to empymod: the electromagnetic
+        fields of 3D sources and receivers in 1D VTI media, together with their
+        Jacobian with respect to the layer resistivities. It is an optional
+        dependency of empymod, which uses it through the parameter
+        ``gradient``, in the frequency, Laplace, and time domains.
+
+        .. card-footer::
+
+            .. code:: bash
+
+                pip install empygrad
+
+            .. code:: bash
+
+                conda install -c conda-forge empygrad
+
+    .. grid-item-card::
         :img-top: _static/elfe3D-logo.svg
 
         .. card-header::
